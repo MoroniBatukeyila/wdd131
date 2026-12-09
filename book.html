@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en"> <head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <meta name="description" content="Book Moroni Kalala Batukeyila for web development, Python scripting, or 
+English instruction sessions.">
+ <title>Book Me | Moroni Kalala Batukeyila</title>
+ <link rel="stylesheet" href="styles/styles.css">
+ <script src="script/main.js" defer></script>
+</head>
+<body>
+ <header>
+ <a href="index.html" class="site-logo">MORONI K.B.</a>
+ <nav aria-label="Main Navigation">
+ <ul>
+ <li><a href="welcome.html">Welcome</a></li>
+ <li><a href="index.html">Home</a></li>
+ <li><a href="about.html">About Me</a></li>
+ <li><a href="book.html" class="active">Book Me</a></li>
+ <li><a href="contact.html">Contact</a></li>
+ </ul>
+ </nav>
+ </header>
+ <main>
+ <section>
+ <h1>Book a Service</h1>
+ <p>Select a service below and schedule a session. I offer front-end web builds, Python automation 
+scripts, and one-on-one English coaching.</p>
+ <div class="services-grid" id="services-container"></div>
+ </section>
+ <section class="section-block">
+ <h2>Schedule Your Session</h2>
+ <form class="contact-form" id="booking-form">
+ <div class="form-group">
+ <label for="client-name">Your Name</label>
+ <input type="text" id="client-name" name="clientName" required minlength="2" placeholder="Alex 
+Martin">
+ </div>
+ <div class="form-group">
+ <label for="client-email">Email Address</label>
+ <input type="email" id="client-email" name="clientEmail" required placeholder="alex@example.com">
+ </div>
+ <div class="form-group">
+ <label for="service-select">Service</label>
+ <select id="service-select" name="serviceSelect" required>
+ <option value="">-- Choose a service --</option>
+ <option value="Website Build (HTML/CSS/JS)">Website Build (HTML/CSS/JS)</option>
+ <option value="Python Data & Scripting">Python Data &amp; Scripting</option>
+ <option value="1-on-1 English Coaching">1-on-1 English Coaching</option>
+ </select>
+ </div>
+ <div class="form-row">
+ <div class="form-group">
+ <label for="booking-date">Preferred Date</label>
+ <input type="date" id="booking-date" name="bookingDate" required>
+ </div>
+ <div class="form-group">
+ <label for="booking-time">Time Slot</label>
+ <select id="booking-time" name="bookingTime" required>
+ <option value="">-- Select time --</option> <option value="09:00 AM">09:00 AM</option>
+ <option value="02:00 PM">02:00 PM</option>
+ <option value="06:00 PM">06:00 PM</option>
+ </select>
+ </div>
+ </div>
+ <div class="form-group">
+ <label for="booking-notes">Project or Session Details</label>
+ <textarea id="booking-notes" name="bookingNotes" rows="4" required minlength="10" 
+placeholder="Briefly describe what you need help with..."></textarea>
+ </div>
+ <button type="submit" class="btn btn-primary">Confirm Booking</button>
+ </form>
+ <div class="form-feedback" id="booking-feedback" role="status" aria-live="polite"></div>
+ <div class="section-block" id="saved-bookings-wrapper" style="display: none;">
+ <h3>Your Scheduled Bookings</h3>
+ <div id="saved-bookings-list"></div>
+ </div>
+ </section>
+ </main>
+ <footer>
+ <p>&copy; <span id="current-year"></span> Moroni Kalala Batukeyila. <span id="visit-counter"></span></p>
+ </footer>
+</body>
+</html>
